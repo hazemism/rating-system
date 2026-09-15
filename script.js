@@ -23,7 +23,7 @@ fetch(
 /watching activity/;
 const TRAKT_CLIENT_ID =
   "91887e3e23bc9c17be6fbdf0a87ca5978a847d7099322b0f15d6e0ca5b9303ea";
-const TRAKT_USERNAME = "scytale";
+const TRAKT_USERNAME = "hazemx";
 
 fetch(`https://api.trakt.tv/users/${TRAKT_USERNAME}/watching`, {
   headers: {
