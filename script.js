@@ -1,19 +1,18 @@
 /listening activity/;
-fetch(
-  "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=hazemfarouk&api_key=a6f725dafa7d37704451de78615c9fce&format=json",
-)
+fetch("https://api.listenbrainz.org/1/user/hazem./playing-now")
   .then((res) => res.json())
   .then((data) => {
     const song = document.getElementById("song");
-    const track = data.recenttracks.track[0];
+    const listen = data.payload.listens[0];
 
-    if (track["@attr"]?.nowplaying !== "true") {
+    if (!listen) {
       song.style.display = "none";
       return;
     }
 
-    document.getElementById("song").innerText =
-      "★ now listening to ---> " + track.name + " - " + track.artist["#text"];
+    const { track_name, artist_name } = listen.track_metadata;
+    song.innerText =
+      "★ now listening to ---> " + track_name + " - " + artist_name;
   })
   .catch((error) => {
     document.getElementById("song").innerText = "";
