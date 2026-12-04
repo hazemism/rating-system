@@ -67,7 +67,6 @@ body {
   width: 13.5vw;
   height: 25vw;
   margin-bottom: 20%;
-  border: 1px solid;
 }
 .mytable {
   text-align: center;
@@ -122,7 +121,7 @@ th {
   justify-content: center;
   margin-top: 10px;
 }
-.watching {
+.watch {
   display: flex;
   bottom: 10px;
   justify-content: center;
@@ -133,6 +132,9 @@ th {
 }
 .last2 {
   float: right;
+}
+.last1 a {
+  text-decoration: none;
 }
 nav {
   display: flex;
