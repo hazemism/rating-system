@@ -57,7 +57,6 @@ body {
 }
 .contaner-frames {
   display: flex;
-  display: flex;
   gap: 20px;
 }
 .frame {
@@ -84,9 +83,6 @@ table {
 
 td,
 th {
-  border-collapse: collapse;
-  margin: auto;
-  width: auto;
   border: 1px solid;
 }
 .note {
@@ -121,12 +117,6 @@ th {
   justify-content: center;
   margin-top: 10px;
 }
-.watch {
-  display: flex;
-  bottom: 10px;
-  justify-content: center;
-  margin-bottom: 10px;
-}
 .name {
   color: var(--color-font);
 }
@@ -154,10 +144,6 @@ th {
     width: auto;
     margin: auto;
     margin-bottom: 20%;
-  }
-  .icons img {
-    width: 40px;
-    height: auto;
   }
   .taste {
     margin: 5%;

@@ -160,11 +160,6 @@
 }
 /*<------------------------------mobile------------------------------>*/
 @media (max-width: 800px) {
-  .icons img {
-    width: 40px;
-    height: auto;
-  }
-
   .serializd {
     width: 40px;
     height: 40px;
