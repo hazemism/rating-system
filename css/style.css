@@ -136,20 +136,6 @@ th {
 .last1 a {
   text-decoration: none;
 }
-nav {
-  display: flex;
-  gap: 20%;
-  align-items: center;
-  justify-content: center;
-  background-color: black;
-  height: 2rem;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-}
-
 @media (max-width: 800px) {
   body {
     font-size: larger;
